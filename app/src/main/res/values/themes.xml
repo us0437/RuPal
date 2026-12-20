@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.RuPal" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/rupal_bg</item>
+        <item name="android:colorAccent">@color/rupal_brass</item>
+    </style>
+</resources>
